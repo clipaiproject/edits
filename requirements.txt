@@ -1,0 +1,4 @@
+streamlit
+librosa
+google-api-python-client
+google-auth
